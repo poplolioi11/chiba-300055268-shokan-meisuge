@@ -2,9 +2,9 @@
   "frames": 182,
   "layout_regions": 4054,
   "units": 3283,
-  "marked_groups": 104,
-  "gap_signs": 30,
-  "annotation_rows": 241,
+  "marked_groups": 609,
+  "gap_signs": 24,
+  "annotation_rows": 591,
   "physical_units": 3283,
   "additional_lines": 0,
   "additional_units": {},
@@ -24,6 +24,7 @@
   "margin_sides": 111,
   "margin_frames": 81,
   "split_columns": 58,
-  "small_text_spans": 27895,
-  "paired_spans": 8935
+  "small_text_spans": 27775,
+  "paired_spans": 7936,
+  "decisions": 17133
 }
